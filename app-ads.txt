@@ -1,6 +1,7 @@
 OWNERDOMAIN=fluxiplay.com
 inventorypartnerdomain=smartbid.ai
 
+google.com, pub-9395676760782772, DIRECT, f08c47fec0942fa0
 bluexad.ai, 1996418805747683328, RESELLER
 brightmountainmedia.com, 2686958, RESELLER
 copper6.com, 766114, RESELLER
